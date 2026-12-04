@@ -1,6 +1,6 @@
 ARG BUILDARCH
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 RUN apk add curl ca-certificates bash jq yq
 
